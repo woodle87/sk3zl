@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centered Button Example</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: grey;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="openAboutBlank()">example</button>
+    <script>
+        function openAboutBlank() {
+            var win = window.open('about:blank');
+            win.document.write('<html><head><title>Embedded Content</title></head><body><script src="https://cdn.jsdelivr.net/gh/woodle87/syeswrider@main/index.html"><\/script></body></html>');
+            win.document.close();
+        }
+    </script>
+</body>
+</html>
